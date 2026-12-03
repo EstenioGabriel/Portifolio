@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="360" fill="#f4f6f7"/>
+
+  <g>
+    <rect x="40" y="90" width="220" height="180" rx="20" fill="#ffffff" stroke="#e7e5e4"/>
+    <text x="64" y="130" font-size="12" font-weight="700" letter-spacing="1" fill="#4f46e5">ETAPA 1</text>
+    <text x="64" y="172" font-size="18" font-weight="700" fill="#1c1917">Planilhas</text>
+    <text x="64" y="196" font-size="18" font-weight="700" fill="#1c1917">brutas</text>
+    <text x="64" y="228" font-size="14" fill="#78716c">Entrada dos dados</text>
+    <text x="64" y="248" font-size="14" fill="#78716c">em planilhas</text>
+  </g>
+
+  <g>
+    <rect x="340" y="90" width="220" height="180" rx="20" fill="#ffffff" stroke="#e7e5e4"/>
+    <text x="364" y="130" font-size="12" font-weight="700" letter-spacing="1" fill="#4f46e5">ETAPA 2</text>
+    <text x="364" y="172" font-size="18" font-weight="700" fill="#1c1917">App em</text>
+    <text x="364" y="196" font-size="18" font-weight="700" fill="#1c1917">Power Platform</text>
+    <text x="364" y="228" font-size="14" fill="#78716c">Construído dentro do</text>
+    <text x="364" y="248" font-size="14" fill="#78716c">ecossistema Microsoft</text>
+  </g>
+
+  <g>
+    <rect x="640" y="90" width="220" height="180" rx="20" fill="#ffffff" stroke="#e7e5e4"/>
+    <text x="664" y="130" font-size="12" font-weight="700" letter-spacing="1" fill="#4f46e5">ETAPA 3</text>
+    <text x="664" y="172" font-size="18" font-weight="700" fill="#1c1917">Indicadores</text>
+    <text x="664" y="196" font-size="18" font-weight="700" fill="#1c1917">calculados</text>
+    <text x="664" y="228" font-size="14" fill="#78716c">Cálculo feito</text>
+    <text x="664" y="248" font-size="14" fill="#78716c">automaticamente</text>
+  </g>
+
+  <g>
+    <rect x="940" y="90" width="220" height="180" rx="20" fill="#ffffff" stroke="#e7e5e4"/>
+    <text x="964" y="130" font-size="12" font-weight="700" letter-spacing="1" fill="#4f46e5">RESULTADO</text>
+    <text x="964" y="172" font-size="18" font-weight="700" fill="#1c1917">Mais tempo</text>
+    <text x="964" y="196" font-size="18" font-weight="700" fill="#1c1917">para a equipe</text>
+    <text x="964" y="228" font-size="14" fill="#78716c">Foco na universidade</text>
+    <text x="964" y="248" font-size="14" fill="#78716c">corporativa</text>
+  </g>
+
+  <line x1="262" y1="190" x2="334" y2="190" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#seta)"/>
+  <line x1="562" y1="190" x2="634" y2="190" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#seta)"/>
+  <line x1="862" y1="190" x2="934" y2="190" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#seta)"/>
+
+  <text x="40" y="318" font-size="14" fill="#78716c">Ilustração do fluxo do app, sem dados reais.</text>
+</svg>
